@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil do Usuário</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .perfil-topbar { display: flex; justify-content: flex-end; align-items: center; }
+    .avatar { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border); }
+    .perfil-card { max-width: 640px; margin: 1rem auto; }
+  </style>
+</head>
+<body>
+  <div class="container p-8">
+    <div class="perfil-topbar mb-4">
+      <img id="perfilAvatarTop" class="avatar" alt="Avatar"
+           src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%23000000'/><circle cx='256' cy='170' r='130' fill='%23b100ff'/><path d='M64 480 C64 320 192 256 256 256 C320 256 448 320 448 480 H64 Z' fill='%23b100ff'/></svg>" />
+    </div>
+
+    <header class="mb-6 text-center">
+      <h1 class="text-3xl text-accent">Perfil</h1>
+      <p class="text-muted-foreground">Gerencie seus dados e avatar</p>
+    </header>
+
+    <div class="bg-card rounded-lg p-6 perfil-card">
+      <div class="space-y-4">
+        <div class="flex items-center gap-4">
+          <img id="perfilAvatar" class="avatar" alt="Avatar"
+               src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%23000000'/><circle cx='256' cy='170' r='130' fill='%23b100ff'/><path d='M64 480 C64 320 192 256 256 256 C320 256 448 320 448 480 H64 Z' fill='%23b100ff'/></svg>" />
+          <div>
+            <h2 id="perfilNome" class="text-xl"></h2>
+            <p id="perfilEmail" class="text-muted-foreground"></p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <a href="catalogo.html" class="button border">Voltar ao catálogo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="perfil.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+** {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Paleta de Cores:
+   Fundo Principal (Lado Esquerdo): #240034 (Roxo Escuro Quase Preto)
+   Roxo Destaque/Primário (Lado Direito): #4a0269 (Roxo Berinjela)
+   Amarelo Dourado (Acento): #ffdb4f
+   Branco: #FFFFFF
+*/
+
+body {
+    display: flex;
+    /* Alinha o conteúdo verticalmente no centro */
+    align-items: center; 
+    /* Remove a centralização geral, pois o flexbox irá dividir a tela */
+    justify-content: space-between; 
+    height: 100vh;
+    /* O fundo principal não é mais usado aqui, os lados o definem */
+    background-color: #240034; 
+}
+
+/* === Lado Esquerdo (Fundo Roxo Escuro - Conteúdo) === */
+.lado-esquerdo {
+    flex: 1; /* Ocupa metade da largura */
+    height: 100vh;
+    background: linear-gradient(135deg, #240034 0%, #4a0269 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagem {
+    max-width: 80%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    /* Adiciona um pequeno filtro para combinar com o tema */
+    filter: grayscale(10%) brightness(1.1); 
+}
+
+/* === Linha Divisória (Opção, mas a sombra já ajuda) === */
+.linha-divisoria {
+    width: 2px;
+    height: 100%;
+    /* Degradê Amarelo Dourado */
+    background: linear-gradient(to bottom, transparent, #ffdb4f, transparent);
+    z-index: 10;
+    position: relative;
+}
+
+/* === Lado Direito (Fundo Roxo Berinjela - Formulário) === */
+.lado-direito {
+    flex: 1; /* Ocupa metade da largura */
+    height: 100vh;
+    /* Usando o roxo mais claro para o fundo do lado do formulário */
+    background: linear-gradient(135deg, #4a0269 0%, #7B1FA2 100%); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+}
+
+/* === Estilo do Container de Login === */
+.container {
+    font-family: 'Raleway', sans-serif; 
+    font-weight: 500;
+    width: 350px;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    background:#4a0269; /* Fundo do container em branco puro */
+    /* Sombra com cor do tema (Roxo Berinjela) */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); 
+    border: 1px solid #E0B2FF;
+}
+
+/* === Estilo do Título === */
+h1 {
+    color: #ffffff; 
+    margin-bottom: 25px;
+    font-size: 32px; /* Maior para dar destaque */
+    font-weight: 700;
+}
+
+/* === Estilo dos Labels === */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #240034; /* Roxo Escuro Quase Preto para labels */
+    font-weight: 600;
+    text-align: left;
+}
+
+/* === Estilo dos Campos de Input === */
+input {
+    border: 2px solid #E0B2FF; 
+    outline: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    background-color: #fafafa;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #ffdb4f; /* Borda Amarela Dourado no foco */
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(255, 219, 79, 0.4); 
+}
+
+/* === Estilo do Botão (Amarelo Dourado) === */
+button {
+    width: 100%;
+    padding: 15px;
+    /* Degradê Amarelo Dourado vibrante */
+    background: linear-gradient(135deg, #ffdb4f 0%, #FFA000 100%); 
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    color: #4a0269; 
+    font-size: 17px;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+    /* Sombra Amarela Dourado */
+    box-shadow: 0 6px 20px rgba(255, 219, 79, 0.4); 
+    text-transform: uppercase;
+}
+
+button:hover {
+    
+    background: linear-gradient(135deg, #4a0269 0%, #240034 100%); 
+    transform: translateY(-3px);
+    color: #ffdb4f; 
+    box-shadow: 0 8px 25px rgba(74, 2, 105, 0.6); 
+}
+
+/* === Mensagem de Erro (Detalhe em Amarelo Dourado) === */
+#mensagem-erro {
+    color: #ffdb4f; /* Amarelo Dourado para erro/alerta */
+    background-color: #4a0269; 
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-weight: 600;
+    font-size: 0.95em;
+    display: inline-block;
+}

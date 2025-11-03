@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .form-card { max-width: 480px; margin: 2rem auto; }
+    .avatar-preview { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <div class="container p-8">
+    <header class="mb-8 flex items-center justify-between">
+      <h1 class="text-3xl text-accent">Criar Conta</h1>
+      <a href="index.html" class="button border">Voltar</a>
+    </header>
+
+    <div class="bg-card rounded-lg p-6 form-card">
+      <form id="formCadastro" class="space-y-4">
+        <div>
+          <label>Nome de usuário</label>
+          <input type="text" id="cad_username" placeholder="Seu nome de usuário" required />
+        </div>
+        <div>
+          <label>Email</label>
+          <input type="text" id="cad_email" placeholder="seu@email.com" required />
+        </div>
+        <div>
+          <label>Senha</label>
+          <input type="password" id="cad_password" placeholder="Crie uma senha" required />
+        </div>
+        <div>
+          <!-- Avatar padrão: SVG roxo fixo -->
+        </div>
+        <div class="flex items-center gap-4">
+          <img id="avatarPreview" class="avatar-preview" alt="Avatar"
+               src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%23000000'/><circle cx='256' cy='170' r='130' fill='%23b100ff'/><path d='M64 480 C64 320 192 256 256 256 C320 256 448 320 448 480 H64 Z' fill='%23b100ff'/></svg>" />
+          <button type="submit" class="button bg-accent">Cadastrar</button>
+        </div>
+        <p id="cad_msg" class="text-muted-foreground"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="cadastro.js" defer></script>
+</body>
+</html>

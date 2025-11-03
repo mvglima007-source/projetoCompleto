@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="api.js" defer></script>
+    <script src="./catalogoJogos.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container p-8">
+        <!-- Topbar com avatar -->
+        <div class="flex items-center justify-between mb-4">
+            <div></div>
+            <a href="perfil.html" title="Perfil">
+              <img id="perfilAvatarHeader" class="avatar" alt="Avatar"
+                   src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%23000000'/><circle cx='256' cy='170' r='130' fill='%23b100ff'/><path d='M64 480 C64 320 192 256 256 256 C320 256 448 320 448 480 H64 Z' fill='%23b100ff'/></svg>" />
+            </a>
+        </div>
+        <!-- Header -->
+        <header class="mb-12 text-center">
+            <h1 class="text-5xl mb-4 text-accent">
+                Game Tracker
+            </h1>
+            <p class="text-lg text-muted-foreground">
+                Descubra, pesquise e acompanhe seus jogos favoritos
+            </p>
+        </header>
+
+        <!-- Search & Filters -->
+        <div class="p-6 mb-8 bg-card rounded-lg">
+            <div class="flex gap-4 flex-wrap">
+                <!-- Busca -->
+                <div class="flex-1">
+                    <input type="text" placeholder="Buscar jogos..." id="jogos" class="search-input" />
+                </div>
+                <button onclick="Buscarjogos()" class="button bg-accent">Pesquisar</button>
+                <button onclick="carregarPopulares()" class="button border">Mais Famosos</button>
+                <button onclick="mostrarFavoritos()" class="button border">Favoritos</button>
+                <!-- Filtro de Gênero -->
+                <select id="filtroGenero">
+                    <option value="all">Todos os Gêneros</option>
+                    <option value="RPG">RPG</option>
+                    <option value="Adventure">Aventura</option>
+                    <option value="Racing">Corrida</option>
+                    <option value="Horror">Terror</option>
+                    <option value="Strategy">Estratégia</option>
+                </select>
+                <!-- Filtro de Plataforma -->
+                <select id="filtroPlataforma">
+                    <option value="all">Todas as Plataformas</option>
+                    <option value="PC">PC</option>
+                    <option value="PlayStation">PlayStation</option>
+                    <option value="Xbox">Xbox</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Results Grid -->
+        <div class="games-grid mb-8" id="divJogos">
+            <!-- Example Game Card -->
+           
+        </div>
+
+        <!-- Empty State -->
+        <div class="text-center p-8 hidden" id="no-results">
+            <p class="text-xl text-muted-foreground">
+                Nenhum jogo encontrado. Tente ajustar os filtros.
+            </p>
+        </div>
+    </div>
+
+</body>
+
+<script>
+  // Avatar do topo é fixo (SVG roxo); nenhum ajuste dinâmico necessário.
+</script>
+
+</html>

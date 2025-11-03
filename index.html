@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Bem-Vindo</title>
+</head>
+<body>
+
+    <div class="lado-esquerdo">
+    <img src="./Logo.png" class="imagem" alt="imagem" width="400px" height="400px" loading="lazy">        
+    </div>
+    <div class="linha-divisoria"></div>
+
+   
+    <div class="lado-direito">
+        <main>
+            <div class="container">
+                <h1>Bem-Vindo</h1>
+                <form action="">
+                    <input type="text" id="usuario" placeholder="Username">
+                    <input type="password" id="password" placeholder="Senha">
+                    <button type="button" id="btn" onclick="validarLogin(event)">Login</button>
+                    <a href="cadastro.html" style="display:block;margin-top:12px;color:#ffdb4f;text-decoration:underline">Criar conta</a>
+                    <p id="mensagem-erro" style="color: red;"></p>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+ <script src="./login.js"></script>
+</html>
